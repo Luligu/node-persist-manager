@@ -274,6 +274,7 @@ export class NodeStorageManager {
  */
 export class NodeStorage {
   private readonly storage: ManagedLocalStorage;
+  // oxlint-disable-next-line eslint/no-unused-private-class-members
   private readonly initOptions: InitOptions;
 
   /**
